@@ -1,0 +1,32 @@
+AntiFeatures:
+  NonFreeNet:
+    en-US: Optional balance and CDR lookup connects to third-party non-free SIP provider portals only when configured by the user.
+Categories:
+  - 'Phone & SMS'
+  - Internet
+License: GPL-3.0-only
+AuthorName: mdsfahim
+SourceCode: https://github.com/mdsfahim/clros-sip
+IssueTracker: https://github.com/mdsfahim/clros-sip/issues
+Changelog: https://github.com/mdsfahim/clros-sip/releases
+
+AutoName: CLros Phone
+
+RepoType: git
+Repo: https://github.com/mdsfahim/clros-sip.git
+
+Builds:
+  - versionName: 1.2.13beta
+    versionCode: 76
+    commit: REPLACE_WITH_FULL_40_CHAR_COMMIT_SHA
+    subdir: app
+    gradle:
+      - 'yes'
+    gradleprops:
+      - fdroidBuild=true
+      - onlyUniversalApk=true
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.2.13beta
+CurrentVersionCode: 76
