@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar" />
+
+    <!-- Full-screen call UI is always presented on a soft-dark canvas (never a white window). -->
+    <style name="Theme.CLrosSip.Call" parent="Theme.MyApplication">
+        <item name="android:windowBackground">#202523</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.CLrosSip.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#F6F7F6</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyApplication</item>
+    </style>
+</resources>
