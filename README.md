@@ -1,3 +1,5 @@
+> **Credit & License:** CLros Phone is based on the original open-source project [mdsfahim/clros-sip](https://github.com/mdsfahim/clros-sip) by mdsfahim, licensed under **GPL-3.0** (see LICENSE). This repository is a maintained build by Redoan Ahammed with performance and call-stability fixes; all original copyrights belong to their respective owners. Linphone SDK and bcg729 are used under their respective open-source licenses.
+
 <div align="center">
 
 <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="CLros Phone Logo" width="96" height="96">
