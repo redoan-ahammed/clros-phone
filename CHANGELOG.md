@@ -134,7 +134,7 @@ The GitHub Release workflow automatically pulls the matching version section bel
 ## [1.2.9.3]
 
 ### Highlights
-- **SIM Balances in Expanded Status Notification:** Expanding the persistent status notification now displays cached active SIM balances underneath your SIP accounts (e.g., `Banglalink • ৳24.70`), while keeping the collapsed view strictly focused on SIP connection status.
+- **SIM Balances in Expanded Status Notification:** Expanding the persistent status notification now displays cached active SIM balances underneath your SIP accounts (e.g., `Banglalink • BDT 24.70`), while keeping the collapsed view strictly focused on SIP connection status.
 - **Unified Notification Controls in Balance Settings:** Moved the SIP notification detail selector (**Off** / **Provider name** / **Balance**) into **Balance → Settings**, alongside new **Show SIM balance on notification** and **Include minutes and data packs** toggles.
 - **4-APK Release Build (`1.2.9.3` & `1.2.9.3WithAccessability`):** Standard `arm64-v8a`, `armeabi-v7a`, and `Universal` builds ship as stable `1.2.9.3` with zero Accessibility permissions, while the 4th Universal Beta APK ships as `1.2.9.3WithAccessability` for Airtel manual-refresh offline balance checks.
 
